@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manish Kumar – Java Backend Developer</title>
+<meta name="description" content="Java and Spring Boot developer building secure REST APIs. Cyber Security B.Tech, ServiceNow CSA and CAD certified.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="intro" aria-hidden="true"><span>MK</span><i></i></div>
+<div id="progress"></div><canvas id="bg" aria-hidden="true"></canvas>
+<header><div class="wrap"><nav aria-label="Primary">
+  <a class="logo" href="#top">Manish Kumar</a>
+  <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#ask" id="asknav" hidden>Ask me</a><a href="#contact">Contact</a>
+  <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme">Theme</button>
+</nav></div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <div>
+    <div class="me"><div class="avatar"><img src="assets/photo.jpg" alt="Portrait of Manish Kumar in a suit and tie" width="220" height="260"></div><div><b>Manish Kumar</b><small><span id="clock">Bhopal, India</span>. Open to work.</small></div></div>
+    <h1 id="h1">I build secure Java backends.</h1>
+    <div class="role"><span id="typed">Java Developer</span><i class="caret"></i></div>
+    <p class="lead">Spring Boot, REST APIs and MySQL, with JWT authentication built in from the first endpoint. Cyber Security undergraduate, 250+ LeetCode problems solved, ServiceNow CSA and CAD certified.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="mailto:manish06jan2004@gmail.com">Email me</a>
+    </div>
+  </div>
+  <div class="console" role="region" aria-label="Interactive API console">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="req"><b>GET</b><span id="path"></span><button id="send" class="pulse">Send</button></div>
+    <div class="status" id="status">Press Send to call the endpoint.</div>
+    <pre id="out" aria-live="polite"></pre>
+  </div>
+</div>
+
+<div class="marq" aria-label="Technologies I use"><div class="marq-track">
+  <div><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Spring Data JPA</span><span>Hibernate</span><span>REST APIs</span><span>MySQL</span><span>Maven</span><span>Git</span><span>Postman</span><span>ServiceNow</span></div>
+  <div aria-hidden="true"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Spring Data JPA</span><span>Hibernate</span><span>REST APIs</span><span>MySQL</span><span>Maven</span><span>Git</span><span>Postman</span><span>ServiceNow</span></div>
+</div></div>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="sub">Two full-stack applications with Java and Spring Boot at the core. Each one is on GitHub.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects by technology"></div>
+  <div class="proj">
+    <article class="card" data-tags="Spring Boot,JWT,MySQL">
+      <h3>MediMap</h3>
+      <p class="tag">Smart nearby medicine finder</p>
+      <p>A location-based web app that shows users nearby pharmacies and whether a medicine is in stock.</p>
+      <div class="flow" aria-label="Architecture"><span>Browser</span><em>›</em><span>REST controller</span><em>›</em><span>Spring Security + JWT</span><em>›</em><span>JPA</span><em>›</em><span>MySQL</span></div>
+      <ul>
+        <li>Designed REST APIs with Spring Data JPA and MySQL for the pharmacy and medicine data.</li>
+        <li>Secured access and user operations with Spring Security and JWT.</li>
+        <li>Built the frontend in HTML, CSS and JavaScript.</li>
+      </ul>
+      <div class="chips"><span>Java</span><span>Spring Boot</span><span>JWT</span><span>MySQL</span></div>
+      <a class="btn" href="https://github.com/Manish0601/Medimap" target="_blank" rel="noopener">View MediMap on GitHub</a>
+    </article>
+    <article class="card" data-tags="Spring Boot,AI,MySQL">
+      <h3>Questify</h3>
+      <p class="tag">AI-powered multiplayer quiz platform</p>
+      <p>A full-stack quiz platform that turns a topic or an uploaded PDF into multiple-choice questions.</p>
+      <div class="flow" aria-label="Architecture"><span>PDF or topic</span><em>›</em><span>PDFBox</span><em>›</em><span>Groq AI</span><em>›</em><span>Quiz</span><em>›</em><span>MySQL</span></div>
+      <ul>
+        <li>Integrated Groq AI to generate questions from topics and documents.</li>
+        <li>Extracted PDF text with Apache PDFBox to automate quiz creation.</li>
+        <li>Built the Spring Boot backend and the browser client.</li>
+      </ul>
+      <div class="chips"><span>Java</span><span>Spring Boot</span><span>Groq AI</span><span>PDFBox</span><span>MySQL</span></div>
+      <a class="btn" href="https://github.com/Manish0601/Questify" target="_blank" rel="noopener">View Questify on GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">The stack I use day to day, grouped by what it does.</p>
+  <div class="skills">
+    <div class="card"><h3>Backend</h3><p>Spring Boot, Spring Framework, Spring Data JPA, Hibernate, REST APIs, JWT authentication</p></div>
+    <div class="card"><h3>Java</h3><p>Core Java, OOP, Collections Framework, exception handling, multithreading, Java 8 features</p></div>
+    <div class="card"><h3>Data</h3><p>MySQL, SQL, DBMS, data structures and algorithms</p></div>
+    <div class="card"><h3>Fundamentals</h3><p>Operating systems, object-oriented design, SDLC, Agile, testing and debugging, application security</p></div>
+    <div class="card"><h3>Tools</h3><p>Git, GitHub, Postman, Maven, IntelliJ IDEA, VS Code</p></div>
+    <div class="card"><h3>Platforms</h3><p>ServiceNow administration and application development</p></div>
+  </div>
+</section>
+
+<section id="credentials">
+  <h2>Credentials</h2>
+  <p class="sub">Education, certifications and results.</p>
+  <div class="two">
+    <div class="card">
+      <h3>Certifications</h3>
+      <div class="row"><div>ServiceNow Certified System Administrator<small>ServiceNow</small></div></div>
+      <div class="row"><div>ServiceNow Certified Application Developer<small>ServiceNow, scored 100%</small></div></div>
+      <div class="row"><div>Java Programming<small>Infosys</small></div></div>
+      <div class="row"><div>Database Solution Expert<small>Wipro</small></div></div>
+    </div>
+    <div class="card">
+      <h3>Education</h3>
+      <div class="row"><div>B.Tech, Cyber Security<small>Lakshmi Narain College of Technology &amp; Science, Bhopal, 2027</small></div><span class="v">8.40 CGPA</span></div>
+      <div class="row"><div>Class XII<small>DAV Public School, Jharkhand</small></div><span class="v">88%</span></div>
+      <div class="row"><div>Class X<small>DAV Public School, Jharkhand</small></div><span class="v">86.8%</span></div>
+      <div class="row"><div><span class="big" data-count="250">250+</span><small>LeetCode problems solved</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" hidden>
+  <h2>Ask about me</h2>
+  <p class="sub">Ask an AI assistant about my skills, projects or background. It answers from my resume only.</p>
+  <div class="card">
+    <div class="filters" id="qchips"></div>
+    <div class="askrow"><input id="q" type="text" maxlength="200" placeholder="For example: What backend experience does Manish have?" aria-label="Your question"><button class="btn primary" id="askbtn">Ask</button></div>
+    <div class="ans empty" id="ans" aria-live="polite">The answer appears here.</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s talk</h2>
+  <p class="sub">I’m looking for a Java developer role where I can build and secure backend services. Send me a message.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:manish06jan2004@gmail.com">manish06jan2004@gmail.com</a>
+    <a class="btn" href="tel:+918709430357">+91 87094 30357</a>
+    <a class="btn" href="https://github.com/Manish0601" target="_blank" rel="noopener">GitHub</a>
+    <button class="btn" id="dl" hidden>Download resume</button>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Manish Kumar. Built with HTML, CSS and JavaScript.</div></footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
